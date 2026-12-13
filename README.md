@@ -43,3 +43,10 @@ Lalu jalankan aplikasinya:
 
 1. Buka file `SistemTokoOnlinee.cbp` di **Code::Blocks**.
 2. Klik **Build and Run** (`F9`).
+
+## Contributors
+
+- [@Salumita-A](https://github.com/Salumita-A)
+- [@dwiwulanr](https://github.com/dwiwulanr)
+- [@heriskaaisyah](https://github.com/heriskaaisyah)
+
