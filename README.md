@@ -48,5 +48,5 @@ Lalu jalankan aplikasinya:
 
 - [@Salumita-A](https://github.com/Salumita-A)
 - [@dwiwulanr](https://github.com/dwiwulanr)
-- [@heriskaaisyah](https://github.com/heriskaaisyah)
+- [@aisyahheriska-spec](https://github.com/aisyahheriska-spec)
 
